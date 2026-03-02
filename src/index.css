@@ -11,3 +11,17 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+body.dark {
+ background: linear-gradient(
+    135deg,
+    #0f172a,
+    #111827,
+    #0b1220
+  );
+  min-height: 100vh;
+  color: #e2e8f0;
+  transition: all 0.3s ease;
+
+  
+}

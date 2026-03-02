@@ -1,0 +1,96 @@
+/* =========================
+   NAVBAR BASE
+========================= */
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: 16px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+
+/* =========================
+   DARK MODE (Works with body.dark)
+========================= */
+
+body.dark .navbar {
+  background: rgba(20, 28, 45, 0.92);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+body.dark .nav-center a {
+  color: #e2e8f0;
+}
+
+body.dark .nav-right button {
+  background: rgba(255, 255, 255, 0.06);
+  color: #f1f5f9;
+}
+
+body.dark .nav-right button:hover {
+  background: rgba(255, 255, 255, 0.14);
+  transform: translateY(-1px);
+}
+
+
+/* =========================
+   LIGHT MODE
+========================= */
+
+body:not(.dark) .navbar {
+  background: rgba(255, 255, 255, 0.95);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+}
+
+body:not(.dark) .nav-center a {
+  color: #1f2937;
+}
+
+body:not(.dark) .nav-right button {
+  background: rgba(0, 0, 0, 0.05);
+  color: #111827;
+}
+
+body:not(.dark) .nav-right button:hover {
+  background: rgba(0, 0, 0, 0.1);
+  transform: translateY(-1px);
+}
+
+
+/* =========================
+   NAV LINKS
+========================= */
+
+.nav-center a {
+  margin: 0 16px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: opacity 0.2s ease;
+}
+
+.nav-center a:hover {
+  opacity: 0.7;
+  
+}
+
+
+/* =========================
+   RIGHT BUTTONS
+========================= */
+
+.nav-right button {
+  margin-left: 12px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}

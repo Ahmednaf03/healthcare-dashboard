@@ -1,0 +1,53 @@
+.details-container {
+  display: flex;
+  justify-content: center;
+  padding: 80px 20px;
+}
+
+.details-card {
+  display: flex;
+  flex-direction: column;
+  justify-items: center;
+  align-items: center;
+  width: 100%;
+  max-width: 520px;
+  padding: 40px;
+  border-radius: 20px;
+}
+.patient-name {
+  margin-top: 15px;
+  margin-bottom: 25px;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.detail-row {
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+}
+
+.details-card button {
+  margin-top: 24px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+body.dark .details-card button {
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+}
+
+body.dark .details-card button:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+body:not(.dark) .details-card button {
+  background: rgba(0,0,0,0.05);
+}
+
+body:not(.dark) .details-card button:hover {
+  background: rgba(0,0,0,0.1);
+}

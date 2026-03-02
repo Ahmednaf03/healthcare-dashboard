@@ -1,0 +1,95 @@
+/* ===============================
+   PERFORMANCE CONTAINER
+================================ */
+
+.performance-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 100px 20px;
+}
+
+
+/* ===============================
+   CARD
+================================ */
+
+.performance-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+/* ===============================
+   DARK MODE
+================================ */
+
+body.dark .performance-card {
+  background: rgba(255, 255, 255, 0.06);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+  color: #e2e8f0;
+}
+
+body.dark .performance-card button {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+
+body.dark .performance-card button:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+
+/* ===============================
+   LIGHT MODE
+================================ */
+
+body:not(.dark) .performance-card {
+  background: #ffffff;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.06);
+  color: #111827;
+}
+
+body:not(.dark) .performance-card button {
+  background: rgba(0, 0, 0, 0.06);
+  color: #111827;
+}
+
+body:not(.dark) .performance-card button:hover {
+  background: rgba(0, 0, 0, 0.12);
+}
+
+
+/* ===============================
+   BUTTON + TEXT
+================================ */
+
+.performance-card button {
+  margin-top: 20px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.performance-card button:hover {
+  transform: translateY(-1px);
+}
+
+.count-text {
+  margin-top: 20px;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.note {
+  margin-top: 25px;
+  font-size: 0.9rem;
+  opacity: 0.7;
+}
